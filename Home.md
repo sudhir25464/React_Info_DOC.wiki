@@ -83,10 +83,9 @@ Security: It helps prevent malicious updates by locking down the exact versions 
 
 In summary, package.json defines the project's metadata, dependencies, and scripts, while package-lock.json ensures consistency and security by locking the exact versions of all dependencies. Together, they help maintain a stable and predictable development environment.
 
-###React Topic Basic to Advance
+### React Topic Basic to Advance
 **1. Introduction to React**
-
-What is React?
+**What is React?**
 Setting up a React environment
 Understanding JSX
 **2. React Components**
