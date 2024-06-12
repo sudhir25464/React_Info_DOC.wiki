@@ -84,110 +84,111 @@ Security: It helps prevent malicious updates by locking down the exact versions 
 In summary, package.json defines the project's metadata, dependencies, and scripts, while package-lock.json ensures consistency and security by locking the exact versions of all dependencies. Together, they help maintain a stable and predictable development environment.
 
 ### React Topic Basic to Advance
+
 **1. Introduction to React**
-**What is React?**
-Setting up a React environment
-Understanding JSX
+* What is React?
+* Setting up a React environment
+* Understanding JSX
 **2. React Components**
-Function components
-Class components
-Props and PropTypes
+* Function components
+* Class components
+* Props and PropTypes
 
 **3. State and Lifecycle**
-State in React
-Lifecycle methods (componentDidMount, componentDidUpdate, componentWillUnmount)
-Handling events
+* State in React
+* Lifecycle methods (componentDidMount, componentDidUpdate, componentWillUnmount)
+* Handling events
 
 **4. React Hooks**
-useState
-useEffect
-useContext
-useRef
-useReducer
-Custom hooks
+* useState
+* useEffect
+* useContext
+* useRef
+* useReducer
+* Custom hooks
 
 **5. Working with Forms**
-Controlled components
-Uncontrolled components
-Form validation
+* Controlled components
+* Uncontrolled components
+* Form validation
 
 **6. React Router**
-Setting up React Router
-Route, Link, NavLink
-Route parameters
-Nested routes
-Redirects and 404 pages
+* Setting up React Router
+* Route, Link, NavLink
+* Route parameters
+* Nested routes
+* Redirects and 404 pages
 
 **7. State Management**
-Context API
-Redux
-Actions, Reducers, and Store
-Middleware (Thunk, Saga)
-Connecting React with Redux
-MobX (optional)
+* Context API
+* Redux
+* Actions, Reducers, and Store
+* Middleware (Thunk, Saga)
+* Connecting React with Redux
+* MobX (optional)
 
 **8. Side Effects and Context**
-Handling side effects with useEffect
-Context API in-depth
+* Handling side effects with useEffect
+* Context API in-depth
 
 **9. Styling in React**
-CSS Modules
-Styled-components
-Emotion
-Tailwind CSS
+* CSS Modules
+* Styled-components
+* Emotion
+* Tailwind CSS
 
 **10. API Integration**
-Fetch API
-Axios
-Handling async data
-Working with RESTful APIs
-GraphQL (optional)
+* Fetch API
+* Axios
+* Handling async data
+* Working with RESTful APIs
+* GraphQL (optional)
 
 **11. Testing in React**
-Introduction to testing
-Jest
-React Testing Library
-Snapshot testing
-12. Code Splitting and Lazy Loading
-Code splitting with React.lazy and Suspense
-Optimizing performance
+* Introduction to testing
+* Jest
+* React Testing Library
+* Snapshot testing
+* 12. Code Splitting and Lazy Loading
+* Code splitting with React.lazy and Suspense
+* Optimizing performance
 
 **13. Performance Optimization**
-React.memo
-useMemo
-useCallback
-Virtualization with react-window or react-virtualized
+* React.memo
+* useMemo
+* useCallback
+* Virtualization with react-window or react-virtualized
 
 **14. Advanced Topics**
-Higher-Order Components (HOC)
-Render props
-Portals
-Error boundaries
-Refs and the DOM
+* Higher-Order Components (HOC)
+* Render props
+* Portals
+* Error boundaries
+* Refs and the DOM
 
 **15. Build Tools and Deployment**
-Webpack
-Babel
-Create React App (CRA)
-Building and deploying React applications
+* Webpack
+* Babel
+* Create React App (CRA)
+* Building and deploying React applications
 
 **16. Server-Side Rendering (SSR)**
-Next.js
-Gatsby (optional)
+* Next.js
+* Gatsby (optional)
 
 **17. TypeScript with React (optional)**
-Setting up TypeScript in React
-TypeScript basics for React
-Advanced TypeScript patterns
+* Setting up TypeScript in React
+* TypeScript basics for React
+* Advanced TypeScript patterns
 
 **18. State Management with Recoil or Zustand (optional)**
-Introduction to Recoil
-Introduction to Zustand
+* Introduction to Recoil
+* Introduction to Zustand
 
 **19. Real-world Projects and Best Practices**
-Building a full-stack application
-Best practices in React development
-Design patterns in React
+* Building a full-stack application
+* Best practices in React development
+* Design patterns in React
 
 
 
