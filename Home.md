@@ -91,7 +91,7 @@ In summary, package.json defines the project's metadata, dependencies, and scrip
 * Setting up a React environment
 * Understanding JSX
 
-**2. React Components**
+**2. React Components** [React Components](https://github.com/sudhir25464/React_Info_DOC/wiki/component)
 * Function components
 * Class components
 * Props and PropTypes
